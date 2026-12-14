@@ -63,7 +63,7 @@ I build software that takes a slow, manual process people hate and makes it fast
 
 ### Off the keyboard
 
-- Riding my motorcycle (below), usually toward a lake
+- Riding my motorcycle
 - Dancing salsa
 - Travelling every chance I get
 - Hunting for the best tacos in Montreal
